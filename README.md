@@ -2,6 +2,9 @@
 
 ![Pico banner](app/resources/banner.png)
 
+> [!IMPORTANT]
+> Pico has been deprecated in favor of new more polished harness focusing solely on OpenAI models [Radar](https://github.com/reimeri/radar)
+
 A small (~3MB app + 150MB CEF) C99 AI agent harness with a native chat UI.
 
 > In active development. Expect breakage

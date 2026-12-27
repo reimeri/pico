@@ -7,8 +7,6 @@
 
 A small (~3MB app + 150MB CEF) C99 AI agent harness with a native chat UI.
 
-> In active development. Expect breakage
-
 ## Features
 
 - `@` file and `#` session tags
